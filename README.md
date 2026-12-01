@@ -104,17 +104,11 @@ The long form, including every opt-out URL the guide prints, is [docs/broker-fam
 
 Measured on 2026-12-01. Full tables and methods are in [docs/RESULTS.md](docs/RESULTS.md).
 
-- 186 brokers were emailed in the first 3 days.
-- 8 of those later logged as bounces.
-- 29 brokers replied demanding a web form.
-- 1,164 eligible brokers were still queued.
 - Of 17 people-search sites in that check: 1 listing removed, 7 still clear, 8 refused because the state has no comprehensive privacy law, and 1 still listed.
 
 A sent letter is a request, not proof of deletion. Brokers typically have weeks to respond.
 
 Anecdotal user experience only: users in our testing reported their spam folders became nearly empty. The Spam folder was not measured. The mailbox view used for the write-up cannot see it, and Gmail deletes Spam on its own schedule. Visible Promotions mail did not fall, and it is mostly ordinary commercial mail. Do not treat any of this as a percentage reduction in spam.
-
-Other caveats, all in the results doc: bounce notices for the 8 logged bounces were not found in visible mail; subject-line reply searches are lower bounds; the 29 web-form demands are the better count for that category; many eligible brokers have not been emailed yet.
 
 ## Setup
 

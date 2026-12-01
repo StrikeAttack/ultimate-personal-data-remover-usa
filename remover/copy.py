@@ -88,7 +88,7 @@ Gmail's per-minute limit is the usual reason a 150-message day ends early. If th
 RESULTS_SHORT = """\
 Results so far
 --------------
-Measured on 2026-12-01, and written up in docs/RESULTS.md: 186 brokers emailed in the first 3 days, 8 bounces, 29 brokers replied demanding a web form, and 1,164 eligible brokers were still queued. Of 17 people-search sites in that check, 1 listing was removed, 7 were still clear, 8 refused because the state has no comprehensive privacy law, and 1 still showed a listing. A sent letter is a request, not a deletion. The Spam folder was not measured.
+Measured on 2026-12-01, and written up in docs/RESULTS.md. Of 17 people-search sites in that check, 1 listing was removed, 7 were still clear, 8 refused because the state has no comprehensive privacy law, and 1 still showed a listing. A sent letter is a request, not a deletion. The Spam folder was not measured.
 """
 
 
