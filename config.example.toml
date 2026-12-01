@@ -1,0 +1,24 @@
+# Copy to config.toml (gitignored) or run ./start.sh and answer the prompts.
+# Placeholders only. Do not put a real name, phone, or street address in git.
+
+[person]
+full_name = "Jane Doe"
+email = "jane@example.com"
+city = "Springfield"
+state = "OH"
+phone = ""
+street_address = ""
+
+[smtp]
+host = "smtp.example.com"
+port = 587
+username = "jane@example.com"
+from_addr = "jane@example.com"
+starttls = true
+password_env = "REMOVER_SMTP_PASSWORD"
+
+[sending]
+daily_batch_size = 150
+delay_seconds = 30
+backoff_seconds = 180
+stop_on_error = true

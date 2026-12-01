@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personal-data-remover"
+version = "0.1.0"
+description = "Ask US data brokers to delete your name, phone, and address, in throttled daily batches."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Maintainers"}]
+
+[project.scripts]
+remover = "remover.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["remover*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
