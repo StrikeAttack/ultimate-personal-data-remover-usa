@@ -1,0 +1,2741 @@
+{
+  "about": "EU/UK-only rows, kept for attribution and not emailed by the US tool.",
+  "curated_on": "2026-12-01",
+  "count": 117,
+  "brokers": [
+    {
+      "id": "11880.com",
+      "name": "11880 (11880 Internet Services AG)",
+      "domain": "11880.com",
+      "website": "https://www.11880.com",
+      "opt_out_url": "https://unternehmen.11880.com/datenschutz",
+      "email": "bdsb@11880.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "1881.no",
+      "name": "1881 Group (1881.no)",
+      "domain": "1881.no",
+      "website": "https://www.1881.no",
+      "opt_out_url": "https://kundeservice.1881.no/support/tickets/new",
+      "email": "personvern@1881.no",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "192.com",
+      "name": "192.com",
+      "domain": "192.com",
+      "website": "https://www.192.com",
+      "opt_out_url": "https://www.192.com/misc/privacy-policy/",
+      "email": "feedback@192.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers-verified.yaml",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "adikteev.com",
+      "name": "Adikteev",
+      "domain": "adikteev.com",
+      "website": "https://www.adikteev.com",
+      "opt_out_url": "https://www.adikteev.com/privacy",
+      "email": "privacy@adikteev.com",
+      "also_emails": [
+        "gdpr@adikteev.com",
+        "dpo@adikteev.com"
+      ],
+      "email_source": "repo",
+      "categories": [
+        "marketing_adtech",
+        "eu_international",
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/bmcgarybot/privacyscrub/blob/HEAD/brokers.json",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "adressandring.se",
+      "name": "Svensk Adressändring and AddressPoint",
+      "domain": "adressandring.se",
+      "website": "https://www.adressandring.se",
+      "opt_out_url": "https://www.adressandring.se/publicfiles/integritetspolicy.pdf",
+      "email": "dpo@adressandring.se",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "albacross.com",
+      "name": "Albacross Nordic AB",
+      "domain": "albacross.com",
+      "website": "https://albacross.com",
+      "opt_out_url": "",
+      "email": "support@albacross.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "altares.com",
+      "name": "Altares (Altares - D&B)",
+      "domain": "altares.com",
+      "website": "https://www.altares.com",
+      "opt_out_url": "",
+      "email": "dpo@altares.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "apis.bg",
+      "name": "APIS",
+      "domain": "apis.bg",
+      "website": "https://www.apis.bg",
+      "opt_out_url": "https://apis.bg/bg/privacy-notice-bg",
+      "email": "dpo@apis.bg",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "aripaev.ee",
+      "name": "Äripäev Infopank",
+      "domain": "aripaev.ee",
+      "website": "https://firma.aripaev.ee",
+      "opt_out_url": "",
+      "email": "andmekaitse@aripaev.ee",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "artemis.com.cy",
+      "name": "Artemis Credit Bureau (Cyprus)",
+      "domain": "artemis.com.cy",
+      "website": "https://www.artemis.com.cy",
+      "opt_out_url": "",
+      "email": "dpo@artemis.com.cy",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "asiakastieto.fi",
+      "name": "Suomen Asiakastieto Oy",
+      "domain": "asiakastieto.fi",
+      "website": "https://www.asiakastieto.fi",
+      "opt_out_url": "",
+      "email": "omatieto@asiakastieto.fi",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "axesor.es",
+      "name": "Axesor",
+      "domain": "axesor.es",
+      "website": "https://www.axesor.es",
+      "opt_out_url": "",
+      "email": "bcatcliente@experian.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [
+        "experian.com"
+      ],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "big.pl",
+      "name": "BIG InfoMonitor",
+      "domain": "big.pl",
+      "website": "https://www.big.pl",
+      "opt_out_url": "",
+      "email": "iod@big.pl",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "bik.pl",
+      "name": "Biuro Informacji Kredytowej (BIK)",
+      "domain": "bik.pl",
+      "website": "https://www.bik.pl",
+      "opt_out_url": "",
+      "email": "iod@bik.pl",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "birthday.se",
+      "name": "Birthday.se",
+      "domain": "birthday.se",
+      "website": "https://www.birthday.se",
+      "opt_out_url": "https://www.birthday.se",
+      "email": "info@birthday.se",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "bizi.si",
+      "name": "Bizi.si (TSmedia)",
+      "domain": "bizi.si",
+      "website": "https://www.bizi.si",
+      "opt_out_url": "https://www.bizi.si",
+      "email": "dpo@tsmedia.si",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "bolagsfakta.se",
+      "name": "Bolagsfakta",
+      "domain": "bolagsfakta.se",
+      "website": "https://www.bolagsfakta.se",
+      "opt_out_url": "https://www.bolagsfakta.se/contact",
+      "email": "",
+      "also_emails": [],
+      "email_source": "",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "cegedim.fr",
+      "name": "Cegedim (professional health-sector database CEGDB)",
+      "domain": "cegedim.fr",
+      "website": "https://www.cegedim.fr",
+      "opt_out_url": "https://www.cegedim.fr/RGPD/Notice_information_CEGDB.pdf",
+      "email": "cnil@cegedim.fr",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "cerved.com",
+      "name": "Cerved",
+      "domain": "cerved.com",
+      "website": "https://www.cerved.com",
+      "opt_out_url": "",
+      "email": "dpo@cerved.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "checkcompany.co.uk",
+      "name": "Company Check Ltd",
+      "domain": "checkcompany.co.uk",
+      "website": "https://www.checkcompany.co.uk/",
+      "opt_out_url": "",
+      "email": "contactus@companycheck.co.uk",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "Business Search"
+      ],
+      "region": "",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "cncb.cz",
+      "name": "Czech Non-Banking Credit Bureau (NRKI / NBCIR)",
+      "domain": "cncb.cz",
+      "website": "https://www.cncb.cz",
+      "opt_out_url": "https://www.cncb.cz/en/gdpr",
+      "email": "poverenec@cncb.cz",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "compass.at",
+      "name": "Compass-Verlag",
+      "domain": "compass.at",
+      "website": "https://compass.at",
+      "opt_out_url": "https://compass.at/en/data-privacy-statement",
+      "email": "datenschutz@compass.at",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditinfo.com.mt",
+      "name": "Creditinfo Malta",
+      "domain": "creditinfo.com.mt",
+      "website": "https://creditinfo.com.mt",
+      "opt_out_url": "",
+      "email": "mlt.data@creditinfo.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditinfo.ee",
+      "name": "Creditinfo Eesti (Krediidiinfo)",
+      "domain": "creditinfo.ee",
+      "website": "https://www.creditinfo.ee",
+      "opt_out_url": "https://www.creditinfo.com/legal/privacy-policy",
+      "email": "dpocigroup@creditinfo.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditinfo.is",
+      "name": "Creditinfo Lanstraust hf. (Creditinfo Iceland)",
+      "domain": "creditinfo.is",
+      "website": "https://www.creditinfo.is",
+      "opt_out_url": "",
+      "email": "personuverndarfulltrui@creditinfo.is",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditinfo.lt",
+      "name": "Creditinfo Lietuva",
+      "domain": "creditinfo.lt",
+      "website": "https://www.creditinfo.lt",
+      "opt_out_url": "",
+      "email": "duomenu.apsauga@creditinfo.lt",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditreform.at",
+      "name": "Creditreform Wirtschaftsauskunftei Kubicki (Austria, Vienna)",
+      "domain": "creditreform.at",
+      "website": "https://www.creditreform.at",
+      "opt_out_url": "https://www.creditreform.at/wien/eu-dsgvo",
+      "email": "creditreform@dataprotect.at",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditreform.bg",
+      "name": "Creditreform Bulgaria",
+      "domain": "creditreform.bg",
+      "website": "https://www.creditreform.bg",
+      "opt_out_url": "",
+      "email": "dpo@creditreform.bg",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditreform.ch",
+      "name": "Creditreform Schweiz",
+      "domain": "creditreform.ch",
+      "website": "https://www.creditreform.ch/",
+      "opt_out_url": "https://www.creditreform.ch/datenschutz",
+      "email": "info@creditreform.ch",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditreform.de",
+      "name": "Creditreform",
+      "domain": "creditreform.de",
+      "website": "https://www.creditreform.de",
+      "opt_out_url": "https://www.creditreform.de/datenschutz",
+      "email": "datenschutz@verband.creditreform.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers-verified.yaml",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditreform.ee",
+      "name": "Creditreform Eesti",
+      "domain": "creditreform.ee",
+      "website": "https://www.creditreform.ee",
+      "opt_out_url": "https://www.creditreform.ee/et/ettevottest/andmekaitsed",
+      "email": "info@creditreform.ee",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "creditreform.lu",
+      "name": "Creditreform Luxembourg",
+      "domain": "creditreform.lu",
+      "website": "https://www.creditreform.lu",
+      "opt_out_url": "https://www.creditreform.lu/datenschutz",
+      "email": "protectiondesdonnees@luxembourg.creditreform.lu",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "crif.at",
+      "name": "CRIF Österreich",
+      "domain": "crif.at",
+      "website": "https://www.crif.at/",
+      "opt_out_url": "https://www.crif.at/datenschutz/",
+      "email": "datenschutz.at@crif.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "crif.ch",
+      "name": "CRIF Schweiz (Teledata)",
+      "domain": "crif.ch",
+      "website": "https://www.crif.ch/",
+      "opt_out_url": "https://www.crif.ch/datenschutz/",
+      "email": "info.ch@crif.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "crif.com",
+      "name": "CRIF S.p.A.",
+      "domain": "crif.com",
+      "website": "https://www.crif.com/",
+      "opt_out_url": "",
+      "email": "dirprivacy@crif.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers-verified.yaml",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "crif.cz",
+      "name": "CRIF Czech Credit Bureau",
+      "domain": "crif.cz",
+      "website": "https://www.crif.cz",
+      "opt_out_url": "",
+      "email": "helpdesk.cz@crif.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "crif.de",
+      "name": "CRIF Bürgel (Germany)",
+      "domain": "crif.de",
+      "website": "https://www.crif.de/",
+      "opt_out_url": "https://www.crif.de/datenschutz/",
+      "email": "datenschutz.de@crif.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "crif.sk",
+      "name": "CRIF Slovakia",
+      "domain": "crif.sk",
+      "website": "https://www.crif.sk",
+      "opt_out_url": "",
+      "email": "dpo.sk@crif.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "unreachable",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "dasoertliche.de",
+      "name": "Das Örtliche",
+      "domain": "dasoertliche.de",
+      "website": "https://www.dasoertliche.de/",
+      "opt_out_url": "https://www.dasoertliche.de/datenschutz",
+      "email": "datenschutz@dasoertliche-marketing.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "dastelefonbuch.de",
+      "name": "DTM Deutsche Tele Medien GmbH",
+      "domain": "dastelefonbuch.de",
+      "website": "https://www.dastelefonbuch.de/",
+      "opt_out_url": "https://www.dastelefonbuch.de/Datenschutz",
+      "email": "info@dtme.de",
+      "also_emails": [
+        "datenschutz@dtme.de"
+      ],
+      "email_source": "repo",
+      "categories": [
+        "Phone Directory",
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml",
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "datocapital.nl",
+      "name": "Dato Capital",
+      "domain": "datocapital.nl",
+      "website": "https://datocapital.nl",
+      "opt_out_url": "",
+      "email": "info@datocapital.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "Business Search"
+      ],
+      "region": "",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "datocapital.uk",
+      "name": "DATO CAPITAL LTD",
+      "domain": "datocapital.uk",
+      "website": "https://www.datocapital.uk/",
+      "opt_out_url": "",
+      "email": "info@datocapital.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "Business Search"
+      ],
+      "region": "",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "dbcfrance.com",
+      "name": "DBC France",
+      "domain": "dbcfrance.com",
+      "website": "https://dbcfrance.com",
+      "opt_out_url": "",
+      "email": "dpo@directbusiness.fr",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "detelefoongids.nl",
+      "name": "Youvia (De Telefoongids / Gouden Gids)",
+      "domain": "detelefoongids.nl",
+      "website": "https://www.detelefoongids.nl",
+      "opt_out_url": "https://www.detelefoongids.nl/privacy/",
+      "email": "privacy@youvia.nl",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "deutschlandcard.de",
+      "name": "DeutschlandCard",
+      "domain": "deutschlandcard.de",
+      "website": "https://www.deutschlandcard.de/",
+      "opt_out_url": "https://www.deutschlandcard.de/datenschutz/datenschutz-hinweise-datenschutzkorrespondenz",
+      "email": "datenschutz@deutschlandcard.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "edictalys.com",
+      "name": "EDICTALYS",
+      "domain": "edictalys.com",
+      "website": "https://www.edictalys.com",
+      "opt_out_url": "",
+      "email": "contact@edictalys.fr",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "editus.lu",
+      "name": "Editus Luxembourg",
+      "domain": "editus.lu",
+      "website": "https://www.editus.lu",
+      "opt_out_url": "https://www.editus.lu/fr/droits-donnees-personnelles",
+      "email": "",
+      "also_emails": [],
+      "email_source": "",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "einforma.pt",
+      "name": "Informa D&B Portugal (eInforma)",
+      "domain": "einforma.pt",
+      "website": "https://www.einforma.pt",
+      "opt_out_url": "",
+      "email": "protecaodedados@informadb.pt",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "enin.ai",
+      "name": "Enin AS",
+      "domain": "enin.ai",
+      "website": "https://enin.ai",
+      "opt_out_url": "",
+      "email": "privacy@enin.ai",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "eniro.se",
+      "name": "Eniro Sverige",
+      "domain": "eniro.se",
+      "website": "https://www.eniro.se/",
+      "opt_out_url": "https://static5.eniro.com/rfi/RTBF_SE.pdf",
+      "email": "info@eniro.com",
+      "also_emails": [
+        "privacy.se@eniro.com"
+      ],
+      "email_source": "repo",
+      "categories": [
+        "People Search Site",
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml",
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "equativ.com",
+      "name": "Equativ (formerly Smart AdServer)",
+      "domain": "equativ.com",
+      "website": "https://equativ.com/",
+      "opt_out_url": "https://privacy.equativ.com/user-rights-hub/",
+      "email": "dpo@equativ.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers-verified.yaml",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "equifax.co.uk",
+      "name": "Equifax UK",
+      "domain": "equifax.co.uk",
+      "website": "https://www.equifax.co.uk",
+      "opt_out_url": "https://www.subjectaccess.uk.equifax.com/subjectaccess/#/dsar-landing-page",
+      "email": "ukdpo@equifax.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [
+        "equifax.com"
+      ],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "equifax.es",
+      "name": "Equifax Ibérica (ASNEF-Equifax)",
+      "domain": "equifax.es",
+      "website": "https://soluciones.equifax.es",
+      "opt_out_url": "https://www2.equifax.es/consumidores/",
+      "email": "",
+      "also_emails": [],
+      "email_source": "",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "etarget.sk",
+      "name": "eTarget s.r.o.",
+      "domain": "etarget.sk",
+      "website": "https://www.etarget.sk/",
+      "opt_out_url": "",
+      "email": "gdpr@etarget.sk",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers-verified.yaml",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "experian.de",
+      "name": "Experian business data Germany, Austria and Switzerland (incl. Informa)",
+      "domain": "experian.de",
+      "website": "https://www.experian.de/",
+      "opt_out_url": "https://www.experian.de/icd-infoblatt",
+      "email": "icd-datenschutz@experian.com",
+      "also_emails": [
+        "businessdach@experian.com"
+      ],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [
+        "experian.com"
+      ],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "experian.dk",
+      "name": "Experian A/S (Denmark)",
+      "domain": "experian.dk",
+      "website": "https://www.experian.dk",
+      "opt_out_url": "",
+      "email": "dpodenmark@experian.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [
+        "experian.com"
+      ],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "experian.es",
+      "name": "BADEXCUG (Experian Bureau de Crédito)",
+      "domain": "experian.es",
+      "website": "https://www.experian.es",
+      "opt_out_url": "https://www.experian.es/legal/marketing-preferences.html",
+      "email": "dpospain@experian.com",
+      "also_emails": [
+        "bcp_spc@experian.com"
+      ],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [
+        "experian.com"
+      ],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "experian.ie",
+      "name": "Experian Ireland",
+      "domain": "experian.ie",
+      "website": "https://www.experian.ie",
+      "opt_out_url": "https://www.experian.ie/legal/information-notice",
+      "email": "info@experian.ie",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "experian.it",
+      "name": "Experian Italia",
+      "domain": "experian.it",
+      "website": "https://www.experian.it",
+      "opt_out_url": "https://www.experian.it/consumatori",
+      "email": "dpoitaly@experian.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "dead",
+      "covered_by": [
+        "experian.com"
+      ],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "experian.no",
+      "name": "Experian Norge AS",
+      "domain": "experian.no",
+      "website": "https://www.experian.no",
+      "opt_out_url": "",
+      "email": "dponorway@experian.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [
+        "experian.com"
+      ],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "finstat.sk",
+      "name": "FinStat",
+      "domain": "finstat.sk",
+      "website": "https://finstat.sk",
+      "opt_out_url": "https://finstat.sk/ochrana-osobnych-udajov/pre-dotknute-osoby",
+      "email": "dpo@finstat.sk",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "firmas.lv",
+      "name": "Firmas.lv",
+      "domain": "firmas.lv",
+      "website": "https://www.firmas.lv",
+      "opt_out_url": "",
+      "email": "serviss@firmas.lv",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "focum.nl",
+      "name": "Focum",
+      "domain": "focum.nl",
+      "website": "https://www.focum.nl",
+      "opt_out_url": "https://www.focum.nl/consumenten/inzageverzoeken/",
+      "email": "info@focum.nl",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "unreachable",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "fonecta.fi",
+      "name": "Fonecta Oy",
+      "domain": "fonecta.fi",
+      "website": "https://www.fonecta.fi",
+      "opt_out_url": "",
+      "email": "tietosuoja@fonecta.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "gelbeseiten.de",
+      "name": "Gelbe Seiten",
+      "domain": "gelbeseiten.de",
+      "website": "https://www.gelbeseiten.de/",
+      "opt_out_url": "https://www.gelbeseiten.de/gsservice/datenschutzhinweis",
+      "email": "datenschutz@gelbeseiten.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "graydoncreditsafe.be",
+      "name": "GraydonCreditsafe Belgium",
+      "domain": "graydoncreditsafe.be",
+      "website": "https://www.graydoncreditsafe.be",
+      "opt_out_url": "https://www.creditsafe.com/be/nl/legal/uw-onderneming-uw-privacy.html",
+      "email": "gyd-gdpr-be@graydoncreditsafe.be",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "herold.at",
+      "name": "HEROLD",
+      "domain": "herold.at",
+      "website": "https://www.herold.at/",
+      "opt_out_url": "https://www.herold.at/datenschutzerklaerung/",
+      "email": "datenschutz@herold.at",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "hitta.se",
+      "name": "hitta.se",
+      "domain": "hitta.se",
+      "website": "https://www.hitta.se/",
+      "opt_out_url": "https://www.hitta.se/kontakta-oss/ta-bort-kontaktsida",
+      "email": "kundservice@hitta.se",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "People Search Site",
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml",
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "iberinform.pt",
+      "name": "Iberinform Portugal",
+      "domain": "iberinform.pt",
+      "website": "https://www.iberinform.pt",
+      "opt_out_url": "",
+      "email": "infoprotecaodados@iberinform.pt",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "icapcrif.com",
+      "name": "ICAP CRIF (Greece)",
+      "domain": "icapcrif.com",
+      "website": "https://icapcrif.com/en/",
+      "opt_out_url": "https://icapcrif.com/en/subject-access-request-procedure/",
+      "email": "privacy@icapcrif.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "idealista.com",
+      "name": "idealista Spain (Idealista, S.A.U.)",
+      "domain": "idealista.com",
+      "website": "https://www.idealista.com",
+      "opt_out_url": "",
+      "email": "privacidad@idealista.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "infocreditgroup.com",
+      "name": "Infocredit Group",
+      "domain": "infocreditgroup.com",
+      "website": "https://infocreditgroup.com",
+      "opt_out_url": "",
+      "email": "dpo@infocreditgroup.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "infojobs.net",
+      "name": "InfoJobs (Adevinta Jobs)",
+      "domain": "infojobs.net",
+      "website": "https://www.infojobs.net",
+      "opt_out_url": "https://ayuda.infojobs.net/hc/es/requests/new",
+      "email": "privacidad@infojobs.net",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "inforegister.ee",
+      "name": "Inforegister (Kreedix OÜ)",
+      "domain": "inforegister.ee",
+      "website": "https://www.inforegister.ee",
+      "opt_out_url": "https://www.inforegister.ee/en/profile_restriction/",
+      "email": "andmekaitse@ir.ee",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "intrum.de",
+      "name": "Intrum Deutschland",
+      "domain": "intrum.de",
+      "website": "https://www.intrum.de/",
+      "opt_out_url": "https://www.intrum.de/zahlungserinnerung-erhalten/uber-intrum/datenschutz/rechte-der-betroffenen-person/",
+      "email": "",
+      "also_emails": [],
+      "email_source": "",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "kompass.com",
+      "name": "Kompass",
+      "domain": "kompass.com",
+      "website": "https://www.kompass.com",
+      "opt_out_url": "",
+      "email": "dpo@kompass.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "unreachable",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "krak.dk",
+      "name": "Krak (Eniro Danmark, also De Gule Sider)",
+      "domain": "krak.dk",
+      "website": "https://www.krak.dk",
+      "opt_out_url": "https://static5.eniro.com/rfi/RTBF_DK.pdf",
+      "email": "privacy@krak.dk",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "krd.pl",
+      "name": "Krajowy Rejestr Długów (KRD)",
+      "domain": "krd.pl",
+      "website": "https://krd.pl",
+      "opt_out_url": "",
+      "email": "iod@krd.pl",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ksv.at",
+      "name": "KSV1870",
+      "domain": "ksv.at",
+      "website": "https://www.ksv.at/",
+      "opt_out_url": "https://www.ksv.at/datenschutzerklaerung",
+      "email": "ksv1870.datenschutzbeauftragter@ksv.at",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "leadforensics.com",
+      "name": "Lead Forensics",
+      "domain": "leadforensics.com",
+      "website": "https://www.leadforensics.com",
+      "opt_out_url": "https://www.leadforensics.com",
+      "email": "data-compliance@leadforensics.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "lursoft.lv",
+      "name": "Lursoft IT",
+      "domain": "lursoft.lv",
+      "website": "https://www.lursoft.lv",
+      "opt_out_url": "",
+      "email": "gdpr@lursoft.lv",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "mcb.mt",
+      "name": "Malta Credit Bureau",
+      "domain": "mcb.mt",
+      "website": "https://mcb.mt",
+      "opt_out_url": "",
+      "email": "dpo@mcb.mt",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "merinfo.se",
+      "name": "Merinfo",
+      "domain": "merinfo.se",
+      "website": "https://www.merinfo.se",
+      "opt_out_url": "https://www.merinfo.se/privacy-policy",
+      "email": "info@merinfo.se",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "mkdgroupe.com",
+      "name": "MKD Groupe",
+      "domain": "mkdgroupe.com",
+      "website": "https://mkdgroupe.com",
+      "opt_out_url": "https://rgpd.mkdgroupe.dev/droits",
+      "email": "dpo@mkdgroupe.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "mrkoll.se",
+      "name": "Mrkoll",
+      "domain": "mrkoll.se",
+      "website": "https://mrkoll.se",
+      "opt_out_url": "https://mrkoll.se",
+      "email": "hej@nusvar.se",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "mtt.hu",
+      "name": "MTT Media (Telefonkönyv.hu, Arany Oldalak)",
+      "domain": "mtt.hu",
+      "website": "https://www.mtt.hu",
+      "opt_out_url": "",
+      "email": "ugyfelszolgalat@mtt.hu",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "northdata.de",
+      "name": "North Data",
+      "domain": "northdata.de",
+      "website": "https://www.northdata.de/",
+      "opt_out_url": "https://www.northdata.de/_privacy",
+      "email": "privacy@northdata.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "paginasamarillas.es",
+      "name": "Páginas Amarillas Spain (Beedigital AI)",
+      "domain": "paginasamarillas.es",
+      "website": "https://www.paginasamarillas.es",
+      "opt_out_url": "https://www.paginasamarillas.es/politica-privacidad",
+      "email": "protecciondatos@beedigital.es",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "paginegialle.it",
+      "name": "Italiaonline (PagineGialle / PagineBianche)",
+      "domain": "paginegialle.it",
+      "website": "https://www.paginegialle.it",
+      "opt_out_url": "https://privacy.italiaonline.it/dpo/form-contatto-dpo",
+      "email": "info@italiaonline.it",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "pai.pt",
+      "name": "Páginas Amarelas Portugal",
+      "domain": "pai.pt",
+      "website": "https://www.pai.pt",
+      "opt_out_url": "",
+      "email": "dpo@paginasamarelas.pt",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "unreachable",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "payback.de",
+      "name": "PAYBACK",
+      "domain": "payback.de",
+      "website": "https://www.payback.de/",
+      "opt_out_url": "https://www.payback.de/info/datenschutz",
+      "email": "datenschutz@payback.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "proff.dk",
+      "name": "Proff ApS (proff.dk)",
+      "domain": "proff.dk",
+      "website": "https://www.proff.dk",
+      "opt_out_url": "",
+      "email": "proff@proff.dk",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "proff.no",
+      "name": "Proff AS (proff.no, forvalt.no)",
+      "domain": "proff.no",
+      "website": "https://www.proff.no",
+      "opt_out_url": "",
+      "email": "support@proff.no",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "prospeo.io",
+      "name": "Prospeo",
+      "domain": "prospeo.io",
+      "website": "https://www.prospeo.io",
+      "opt_out_url": "https://prospeo.io/opt-out",
+      "email": "privacy@prospeo.io",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ratsit.se",
+      "name": "Ratsit",
+      "domain": "ratsit.se",
+      "website": "https://www.ratsit.se",
+      "opt_out_url": "https://www.ratsit.se/tabort",
+      "email": "",
+      "also_emails": [],
+      "email_source": "",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "schufa.de",
+      "name": "SCHUFA Holding AG",
+      "domain": "schufa.de",
+      "website": "https://www.schufa.de/",
+      "opt_out_url": "",
+      "email": "datenschutz@schufa.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers-verified.yaml",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "smartclip.tv",
+      "name": "Smartclip",
+      "domain": "smartclip.tv",
+      "website": "https://www.smartclip.tv/",
+      "opt_out_url": "",
+      "email": "privacy@smartclip.tv",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers-verified.yaml",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "solocal.com",
+      "name": "Solocal Group (Pages Jaunes)",
+      "domain": "solocal.com",
+      "website": "https://www.solocal.com",
+      "opt_out_url": "",
+      "email": "dpo@solocal.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "stepstone.de",
+      "name": "Stepstone (The Stepstone Group Deutschland GmbH)",
+      "domain": "stepstone.de",
+      "website": "https://www.stepstone.de",
+      "opt_out_url": "https://www.stepstone.de/e-recruiting/rechtliches/datenschutzerklarung/",
+      "email": "datenschutz@stepstone.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "suomennumeropalvelu.fi",
+      "name": "Suomen Numeropalvelu",
+      "domain": "suomennumeropalvelu.fi",
+      "website": "https://www.suomennumeropalvelu.fi",
+      "opt_out_url": "https://www.suomennumeropalvelu.fi/tietosuojaseloste",
+      "email": "tietosuoja@fonecta.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "syna.se",
+      "name": "Syna",
+      "domain": "syna.se",
+      "website": "https://www.syna.se",
+      "opt_out_url": "https://upplysningar.syna.se/publicarticle/integritetspolicy",
+      "email": "dso@syna.se",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tagadamedia.com",
+      "name": "TAGADAMEDIA",
+      "domain": "tagadamedia.com",
+      "website": "https://www.tagadamedia.com",
+      "opt_out_url": "",
+      "email": "contact@tagadamedia.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "telefoonboek.nl",
+      "name": "Places Nummerinformatie (Telefoonboek, Places.nl)",
+      "domain": "telefoonboek.nl",
+      "website": "https://www.telefoonboek.nl",
+      "opt_out_url": "https://www.places.nl/verwijderverzoek/",
+      "email": "info@places.nl",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "termene.ro",
+      "name": "Termene.ro (Termene Just)",
+      "domain": "termene.ro",
+      "website": "https://www.termene.ro",
+      "opt_out_url": "",
+      "email": "dataprotection@termene.ro",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tiresias.gr",
+      "name": "Tiresias",
+      "domain": "tiresias.gr",
+      "website": "https://www.tiresias.gr",
+      "opt_out_url": "https://mytiresiasdata.tiresias.gr/el",
+      "email": "customerservice@tiresias.gr",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "transunion.co.uk",
+      "name": "TransUnion International UK Limited",
+      "domain": "transunion.co.uk",
+      "website": "https://www.transunion.co.uk",
+      "opt_out_url": "https://www.transunion.co.uk/legal/privacy-centre/your-data-rights",
+      "email": "",
+      "also_emails": [],
+      "email_source": "",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "truecaller.com",
+      "name": "Truecaller",
+      "domain": "truecaller.com",
+      "website": "https://www.truecaller.com",
+      "opt_out_url": "https://www.truecaller.com/opt-out",
+      "email": "optout@truecaller.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "phone_telecom",
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/bmcgarybot/privacyscrub/blob/HEAD/brokers.json",
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "uc.se",
+      "name": "UC AB",
+      "domain": "uc.se",
+      "website": "https://www.uc.se",
+      "opt_out_url": "",
+      "email": "info@uc.se",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vainu.com",
+      "name": "Vainu Oy",
+      "domain": "vainu.com",
+      "website": "https://www.vainu.com",
+      "opt_out_url": "",
+      "email": "privacy@vainu.io",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vz.lt",
+      "name": "Rekvizitai.lt",
+      "domain": "vz.lt",
+      "website": "https://rekvizitai.vz.lt",
+      "opt_out_url": "https://rekvizitai.vz.lt",
+      "email": "duomenubaze@verslozinios.lt",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "wilmingtonplc.com",
+      "name": "Wilmington plc",
+      "domain": "wilmingtonplc.com",
+      "website": "https://www.wilmingtonplc.com",
+      "opt_out_url": "",
+      "email": "dataprotection@wilmingtonplc.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "wlw.de",
+      "name": "Visable GmbH (wlw.de, Wer liefert was)",
+      "domain": "wlw.de",
+      "website": "https://www.wlw.de",
+      "opt_out_url": "https://www.wlw.de/de/unternehmen/rechtliche-hinweise/datenschutz-20230720",
+      "email": "datenschutz@visable.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "marketing"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "yasni.de",
+      "name": "Yasni",
+      "domain": "yasni.de",
+      "website": "https://www.yasni.de/",
+      "opt_out_url": "https://www.yasni.de/datenschutz",
+      "email": "datenschutz@yasni.de",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "yell.com",
+      "name": "Yell (Yell Limited)",
+      "domain": "yell.com",
+      "website": "https://www.yell.com",
+      "opt_out_url": "https://www.yell.com/legal/data-protection-privacy-policy/",
+      "email": "dpo@yell.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "yellow.com.mt",
+      "name": "Yellow Pages Malta",
+      "domain": "yellow.com.mt",
+      "website": "https://www.yellow.com.mt",
+      "opt_out_url": "",
+      "email": "dpo@yellow.com.mt",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zlatestranky.sk",
+      "name": "Zlaté stránky (WeNet SK)",
+      "domain": "zlatestranky.sk",
+      "website": "https://www.zlatestranky.sk",
+      "opt_out_url": "https://wenetonline.sk/zasady-ochrany-osobnych-udajov/",
+      "email": "gdpr@wenetonline.sk",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "people-search"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zoznam.sk",
+      "name": "Zoznam (firma.zoznam.sk)",
+      "domain": "zoznam.sk",
+      "website": "https://www.zoznam.sk",
+      "opt_out_url": "https://www.zoznam.sk",
+      "email": "ochrana.udajov@firma.zoznam.sk",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "financial-b2b"
+      ],
+      "region": "eu",
+      "scope": "eu_uk",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/drumandbytes/delistd/blob/HEAD/data/brokers.yaml"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    }
+  ]
+}

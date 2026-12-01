@@ -1,0 +1,138 @@
+{
+  "about": "Parent companies and brands from 2026 California data-broker registry filings and the companies' own sites. x_handle is set only when a public X profile matched the company (its name and website, or a brand account the parent profile says it runs). An empty x_handle means the official account was not confirmed. Do not guess.",
+  "handles_checked": "2026-12-01",
+  "registry_note": "Ownership groups follow the 2026 California Privacy Protection Agency data broker registry. The registry is published at https://privacy.ca.gov/.",
+  "families": [
+    {
+      "id": "peopleconnect",
+      "name": "PeopleConnect",
+      "x_handle": "",
+      "suppression": "shared",
+      "opt_out_url": "https://suppression.peopleconnect.us/",
+      "note": "In testing, one suppression on the PeopleConnect center covered TruthFinder, Instant Checkmate, and US Search. The same registry filing also lists Classmates, Addresses.com, and ZabaSearch. Re-check those brands; a shared parent does not always mean a shared database.",
+      "sites": [
+        {"name": "Intelius", "domains": ["intelius.com"], "opt_out_url": "https://www.intelius.com/opt-out", "x_handle": "Intelius"},
+        {"name": "TruthFinder", "domains": ["truthfinder.com"], "opt_out_url": "https://www.truthfinder.com/opt-out/", "x_handle": "TruthFinder"},
+        {"name": "Instant Checkmate", "domains": ["instantcheckmate.com"], "opt_out_url": "https://www.instantcheckmate.com/opt-out/", "x_handle": ""},
+        {"name": "US Search", "domains": ["ussearch.com"], "opt_out_url": "https://suppression.peopleconnect.us/", "x_handle": ""},
+        {"name": "Classmates", "domains": ["classmates.com"], "opt_out_url": "", "x_handle": "classmates"},
+        {"name": "Addresses.com", "domains": ["addresses.com"], "opt_out_url": "https://www.intelius.com/privacy-center", "x_handle": ""},
+        {"name": "ZabaSearch", "domains": ["zabasearch.com"], "opt_out_url": "https://suppression.peopleconnect.us/", "x_handle": ""}
+      ]
+    },
+    {
+      "id": "ltvco",
+      "name": "The Lifetime Value Co.",
+      "x_handle": "theltvco",
+      "suppression": "separate",
+      "opt_out_url": "",
+      "note": "These brands share a parent. In testing, that did not make one opt-out clear the others. File each site that still shows a listing.",
+      "sites": [
+        {"name": "BeenVerified", "domains": ["beenverified.com"], "opt_out_url": "https://www.beenverified.com/svc/optout/search/optouts", "x_handle": "BeenVerified"},
+        {"name": "PeopleLooker", "domains": ["peoplelooker.com"], "opt_out_url": "https://www.peoplelooker.com/svc/optout/search/optouts", "x_handle": "PeopleLooker"},
+        {"name": "PeopleSmart", "domains": ["peoplesmart.com"], "opt_out_url": "", "x_handle": "PeopleSmart"},
+        {"name": "NeighborWho", "domains": ["neighborwho.com"], "opt_out_url": "", "x_handle": "UseNeighborWho"},
+        {"name": "NumberGuru", "domains": ["numberguru.com"], "opt_out_url": "", "x_handle": "numberguru"},
+        {"name": "Ownerly", "domains": ["ownerly.com"], "opt_out_url": "", "x_handle": "useownerly"},
+        {"name": "Bumper", "domains": ["bumper.com"], "opt_out_url": "", "x_handle": "Bumperdotcom"},
+        {"name": "ReversePhone", "domains": ["reversephone.com"], "opt_out_url": "", "x_handle": ""}
+      ]
+    },
+    {
+      "id": "mta",
+      "name": "Mississippi Tornado Alley, LLC",
+      "x_handle": "",
+      "suppression": "separate",
+      "opt_out_url": "",
+      "note": "In testing, each of these sites required its own request. The forms look almost the same, and the confirmation emails often arrived late and in one batch.",
+      "sites": [
+        {"name": "FastPeopleSearch", "domains": ["fastpeoplesearch.com"], "opt_out_url": "https://www.fastpeoplesearch.com/optout", "x_handle": ""},
+        {"name": "CyberBackgroundChecks", "domains": ["cyberbackgroundchecks.com"], "opt_out_url": "https://www.cyberbackgroundchecks.com/removal", "x_handle": ""},
+        {"name": "AdvancedBackgroundChecks", "domains": ["advancedbackgroundchecks.com"], "opt_out_url": "https://www.advancedbackgroundchecks.com/opt-out", "x_handle": ""},
+        {"name": "FastBackgroundCheck", "domains": ["fastbackgroundcheck.com"], "opt_out_url": "https://www.fastbackgroundcheck.com/optout", "x_handle": ""},
+        {"name": "PeopleSearchNow", "domains": ["peoplesearchnow.com"], "opt_out_url": "", "x_handle": ""},
+        {"name": "Phonebooks", "domains": ["phonebooks.com"], "opt_out_url": "", "x_handle": ""},
+        {"name": "Search People FREE", "domains": ["searchpeoplefree.com"], "opt_out_url": "https://www.searchpeoplefree.com/opt-out", "x_handle": ""},
+        {"name": "SmartBackgroundChecks", "domains": ["smartbackgroundchecks.com"], "opt_out_url": "https://www.smartbackgroundchecks.com/remove", "x_handle": ""},
+        {"name": "USA-People-Search", "domains": ["usa-people-search.com"], "opt_out_url": "", "x_handle": ""},
+        {"name": "USPhonebook", "domains": ["usphonebook.com"], "opt_out_url": "https://www.usphonebook.com/removal", "x_handle": ""}
+      ]
+    },
+    {
+      "id": "spokeo",
+      "name": "Spokeo, Inc.",
+      "x_handle": "Spokeo",
+      "suppression": "separate",
+      "opt_out_url": "https://www.spokeo.com/optout",
+      "note": "Spokeo and That's Them take separate requests. That's Them is called out on Spokeo's own privacy materials as its own tool. Re-check AnyWho, which the registry lists under the same parent.",
+      "sites": [
+        {"name": "Spokeo", "domains": ["spokeo.com"], "opt_out_url": "https://www.spokeo.com/optout", "x_handle": "Spokeo"},
+        {"name": "ThatsThem", "domains": ["thatsthem.com"], "opt_out_url": "https://thatsthem.com/optout", "x_handle": ""},
+        {"name": "AnyWho", "domains": ["anywho.com"], "opt_out_url": "", "x_handle": ""}
+      ]
+    },
+    {
+      "id": "peoplefinders",
+      "name": "Peoplefinders, LLC",
+      "x_handle": "peoplefinders",
+      "suppression": "separate",
+      "opt_out_url": "https://www.peoplefinders.com/opt-out",
+      "note": "Same parent, separate sites. File each brand that still lists you.",
+      "sites": [
+        {"name": "PeopleFinders", "domains": ["peoplefinders.com"], "opt_out_url": "https://www.peoplefinders.com/opt-out", "x_handle": "peoplefinders"},
+        {"name": "PublicRecordsNOW", "domains": ["publicrecordsnow.com"], "opt_out_url": "", "x_handle": ""},
+        {"name": "PrivateEye", "domains": ["privateeye.com"], "opt_out_url": "", "x_handle": ""},
+        {"name": "Veromi", "domains": ["veromi.com"], "opt_out_url": "", "x_handle": ""}
+      ]
+    },
+    {
+      "id": "whitepages",
+      "name": "Whitepages, Inc.",
+      "x_handle": "Whitepages",
+      "suppression": "single",
+      "opt_out_url": "https://www.whitepages.com/suppression-requests",
+      "note": "One site in this registry filing. The form starts from your listing URL and can ask for a phone call with a short code.",
+      "sites": [
+        {"name": "Whitepages", "domains": ["whitepages.com"], "opt_out_url": "https://www.whitepages.com/suppression-requests", "x_handle": "Whitepages"}
+      ]
+    },
+    {
+      "id": "insightbridge",
+      "name": "Insightbridge LLC",
+      "x_handle": "",
+      "suppression": "single",
+      "opt_out_url": "https://www.mylife.com/privacyrequest",
+      "note": "MyLife is the people-search brand in this filing. Its form asks for a birth year. This tool does not collect or store a date of birth; type that only on the site if you choose to.",
+      "sites": [
+        {"name": "MyLife", "domains": ["mylife.com"], "opt_out_url": "https://www.mylife.com/privacyrequest", "x_handle": ""}
+      ]
+    },
+    {
+      "id": "freedata",
+      "name": "Free Data Services, LLC",
+      "x_handle": "",
+      "suppression": "single",
+      "opt_out_url": "https://www.truepeoplesearch.com/removal",
+      "note": "TruePeopleSearch is its own filing. FamilyTreeNow is a different site with its own form; do not assume one covers the other.",
+      "sites": [
+        {"name": "TruePeopleSearch", "domains": ["truepeoplesearch.com"], "opt_out_url": "https://www.truepeoplesearch.com/removal", "x_handle": ""}
+      ]
+    }
+  ],
+  "other_brands": [
+    {
+      "name": "FamilyTreeNow",
+      "domains": ["familytreenow.com"],
+      "opt_out_url": "https://www.familytreenow.com/optout",
+      "x_handle": "familytreenow",
+      "note": "Not part of the eight registry groups above. The form asks for a date of birth or a street address. In testing, this site and TruePeopleSearch refused removals for residents of states with no comprehensive privacy law, including after a page that said the listing would be removed in 72 hours."
+    },
+    {
+      "name": "Radaris",
+      "domains": ["radaris.com"],
+      "opt_out_url": "https://radaris.com/control-privacy",
+      "x_handle": "",
+      "note": "Opt-out URL as recorded in the source lists on 2026-11-29. Pages move. No official X account was confirmed."
+    }
+  ]
+}

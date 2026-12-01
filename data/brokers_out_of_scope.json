@@ -1,0 +1,130 @@
+{
+  "about": "Rows limited to other non-US countries. Not emailed by the US tool.",
+  "curated_on": "2026-12-01",
+  "count": 5,
+  "brokers": [
+    {
+      "id": "411reverselookup.ca",
+      "name": "411reverselookup.ca",
+      "domain": "411reverselookup.ca",
+      "website": "https://www.411reverselookup.ca/",
+      "opt_out_url": "",
+      "email": "",
+      "also_emails": [],
+      "email_source": "",
+      "categories": [
+        "Phone Directory"
+      ],
+      "region": "",
+      "scope": "out_of_scope",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "casadosdados.com.br",
+      "name": "Jhonata Menezes dos Santos Desenvolvimento",
+      "domain": "casadosdados.com.br",
+      "website": "https://casadosdados.com.br/",
+      "opt_out_url": "",
+      "email": "jhonatamenezes@jmsdev.com.br",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "Business Search"
+      ],
+      "region": "",
+      "scope": "out_of_scope",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "joblookup.com.au",
+      "name": "JobLookup Ltd",
+      "domain": "joblookup.com.au",
+      "website": "https://www.joblookup.com.au/",
+      "opt_out_url": "",
+      "email": "",
+      "also_emails": [],
+      "email_source": "",
+      "categories": [
+        "Profile Data Broker"
+      ],
+      "region": "",
+      "scope": "out_of_scope",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [],
+      "sources": [
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "pagesjaunes.ca",
+      "name": "Pages Jaunes Solutions numériques et médias Limitée",
+      "domain": "pagesjaunes.ca",
+      "website": "https://www.pagesjaunes.ca/",
+      "opt_out_url": "",
+      "email": "privacy@yp.ca",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "Business Search"
+      ],
+      "region": "",
+      "scope": "out_of_scope",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [
+        "yp.ca"
+      ],
+      "sources": [
+        "https://github.com/optery/optery-data-brokers-directory/blob/HEAD/data/data-brokers.json"
+      ],
+      "x_posts": [],
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "whitepages.ca",
+      "name": "White Pages Canada",
+      "domain": "whitepages.ca",
+      "website": "https://whitepages.ca",
+      "opt_out_url": "https://www.whitepages.com/suppression-requests",
+      "email": "support@whitepages.com",
+      "also_emails": [],
+      "email_source": "repo",
+      "categories": [
+        "People Search"
+      ],
+      "region": "CA",
+      "scope": "out_of_scope",
+      "us_people_search": false,
+      "site_status": "live",
+      "covered_by": [
+        "whitepages.com"
+      ],
+      "sources": [
+        "https://github.com/OptOutRights/broker-directory/blob/HEAD/data/brokers.csv"
+      ],
+      "x_posts": [
+        "https://x.com/altiamkabir/status/2120092324822950320",
+        "https://x.com/botorious_bots/status/2126868009725866403",
+        "https://x.com/xelmio/status/2123102111894216836"
+      ],
+      "checked": "2026-11-29"
+    }
+  ]
+}

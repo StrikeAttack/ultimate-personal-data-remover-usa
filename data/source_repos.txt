@@ -1,0 +1,9 @@
+https://github.com/bmcgarybot/privacyscrub
+https://github.com/digisamroc/eraser
+https://github.com/Doaky/optout
+https://github.com/drumandbytes/delistd
+https://github.com/optery/optery-data-brokers-directory
+https://github.com/OptOutRights/broker-directory
+https://github.com/Persprotect/data-broker-opt-out-list
+https://github.com/stephenlthorn/auto-identity-remove
+https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List
