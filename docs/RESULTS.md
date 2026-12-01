@@ -4,51 +4,6 @@ Counts below were measured on 2026-12-01. They are aggregate campaign statistics
 
 This is not a complete “spam is gone” study. The Spam folder could not be read, and the visible Promotions label is mostly ordinary commercial mail, not a clean measure of unsolicited broker or loan spam.
 
-## Deletion letters
-
-**Source:** campaign send log and tool state, as of 2026-12-01. First logged send: 2026-11-29 20:41 UTC−6. Latest log timestamp: 2026-12-01 10:20 UTC−6.
-
-| Measure | Count | Method |
-| --- | ---: | --- |
-| Unique brokers emailed (provider accepted the message) | 186 | Distinct brokers in the send log with a message id |
-| Logged as bounced after send | 8 | Send-log status: 7 “address not found,” 1 blocked no-reply address |
-| Send attempts that failed before delivery | 1 | Provider rate-limit error; no message id |
-| Unique brokers with a current `sent` status and no bounce row | 178 | Send log, after subtracting the 8 bounces and the 1 failed attempt (one broker appears in both a `sent` row and a bounce row) |
-| Total send-log rows | 188 | 179 `sent` + 8 bounced + 1 error |
-
-**Sends by calendar day (UTC−6):**
-
-| Date | `sent` | Bounced | Failed | Notes |
-| --- | ---: | ---: | ---: | --- |
-| 2026-11-29 | 150 | 0 | 0 | First batch |
-| 2026-11-30 | 1 | 0 | 0 | Batch stopped early by a rate limit |
-| 2026-12-01 | 28 | 8 | 1 | Bounces were logged on this day; they may belong to earlier sends |
-
-**Catalog and remaining (same state file, 2026-12-01):**
-
-| Measure | Count | Method |
-| --- | ---: | --- |
-| Brokers in the working catalog | 1,529 | Tool state |
-| Eligible for this jurisdiction at the start of sending | 1,351 | Catalog minus skipped parent companies, platform-only entries, entries with no email, and entries that exclude this jurisdiction |
-| Added from a 2026-11-29 community-list import | 642 | Import record in the campaign state directory |
-| Not yet marked sent | 1,164 | Eligible brokers with no `sent` request in tool state |
-| Of those, already drafted but unsent | 263 | Tool state: request exists in `draft` |
-| Not yet drafted | 901 | Eligible brokers with no request record |
-
-A “sent” letter is a request, not proof of deletion. Brokers typically have weeks to respond.
-
-### Replies and web forms
-
-The tool state’s inbound-mail log is empty, so replies were not tallied there.
-
-| Measure | Count | Method and limits |
-| --- | ---: | --- |
-| Brokers that replied asking for a web form | 29 | Campaign form queue; every entry is tagged as coming from a reply |
-| Inbound threads whose subject contained “Automatic reply,” “Autoreply,” “auto-reply,” or “Out of Office” (2026-11-28 through 2026-12-01) | 1 | Gmail search; subject-only, so this is a lower bound |
-| Inbound threads whose subject contained “Deletion and opt-out request” in the same window | 2 | Gmail search, excluding Sent; one of these is the automatic reply above, so unique threads = 2 |
-| Inbound threads whose subject contained privacy, deletion, “your request,” verification, or opt-out in the same window | 5 | Gmail search, excluding Sent; includes the 2 threads above. Many broker replies use other subject lines, so this is not a complete reply census |
-| Bounce notices found in visible Gmail for 2026-11-28 through 2026-12-01 | 0 | Searches for mailer-daemon/postmaster, “undeliverable,” “delivery status,” “address not found,” “wasn’t delivered,” and similar. The 8 send-log bounces were not found in visible mail; they may have landed in Spam (unreadable here) or been recorded another way |
-
 ## Visible marketing and “spam-like” email
 
 **Window:** 2026-10-01 through 2026-12-01. Campaign markers used for comparison: people-search opt-outs around 2026-11-17; deletion letters starting 2026-11-29.
@@ -107,5 +62,3 @@ Of the 17 people-search sites in that check:
 - Gmail Spam was not measured. Do not treat the Promotions table, or the empty “Junk Email” label, as a Spam-folder count.
 - Promotions and keyword searches cover only mail the connector can see (not Spam). Promotions is a poor proxy for unsolicited data-broker or loan spam.
 - The post-2026-11-17 email window is only 15 days and includes holiday marketing, so a higher Promotions rate in that window is not evidence that the campaign increased or failed to reduce spam.
-- Bounce notices for the 8 logged bounces were not found in visible Gmail.
-- Reply counts from subject-line searches are incomplete lower bounds; 29 web-form demands in the campaign queue are the more complete measured figure for that category.

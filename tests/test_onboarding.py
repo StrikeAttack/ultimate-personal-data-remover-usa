@@ -47,8 +47,9 @@ def test_explanation_covers_the_required_warnings():
         "nearly empty",
         "was not measured",
         "privacy.ca.gov/drop",
-        "186",
-        "1,164",
+        "1 listing was removed",
+        "7 were still clear",
+        "8 refused",
     ):
         assert phrase in text, phrase
     assert "percentage reduction" not in text or "not a percentage" in text

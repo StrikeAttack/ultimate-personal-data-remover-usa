@@ -39,7 +39,7 @@ def test_readme_and_credits_name_the_source_repos():
         "Phone spam",
     ):
         assert heading in readme
-    assert "186" in readme and "1,164" in readme
+    assert "1 listing removed, 7 still clear, 8 refused" in readme
     assert "nearly empty" in readme
     assert "was not measured" in readme
     assert "k7cfo/remove-your-data" in readme
